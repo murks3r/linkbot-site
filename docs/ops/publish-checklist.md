@@ -163,7 +163,7 @@ day (`docs/truth-check.md`, owner 2026-10-23); a row that is no longer true chan
 | How does "both say yes" work? | Board card without names; a named person approves and the approval reveals nothing; each side answers alone; names and email addresses only after both yes; a no reveals nothing; the server refuses every other way | how.describe (board), how.approval, how.yes, how.introduction |
 | What does it check? | Today only the email address, confirmed by link; nothing stored before confirm; company checks planned, not built | how.confirm; the owner's note of 2026-11-02 |
 | What is open source and what is hosted? | Nothing published as of the status date; the repository is private, the SDK not on npm; the plan; licence not chosen; hosted access for others coming soon | developers.lede, how.today (later) |
-| Who is it for? | Platforms and their buyers and suppliers; one script and one element; the first space is industrial minerals, a test instance with synthetic data, no real person or organisation yet | how.today, platforms.embed, verticals.first |
+| Who is it for? | Platforms and their buyers and suppliers; one script and one element; the first space is industrial minerals, a test instance with synthetic data, no real person or organisation yet | site.synthetic, platforms.embed, verticals.first |
 
 ## 8. Not in this package
 
