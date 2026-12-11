@@ -11,7 +11,7 @@ import { CONTACT_EMAIL } from '../src/lib/contact.ts';
 import { LANGS, catalogues } from '../src/i18n/index.ts';
 
 const UNOWNED = ['linkbot', 'org'].join('.');
-const DOMAIN = 'sensalio.de';
+const DOMAIN = 'sensalio.com';
 const dist = fileURLToPath(new URL('../dist/', import.meta.url));
 const skip = !existsSync(join(dist, 'index.html')) && 'build the site first';
 

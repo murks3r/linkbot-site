@@ -10,12 +10,12 @@ import { remarkPublicName } from './src/integrations/public-name.ts';
 /* The public site is static and crawlable, in five languages: English at the root, the others
    under /de, /es, /it and /fr (src/i18n). SITE_URL is the canonical origin (canonical links,
    Open Graph, schema.org, robots.txt and the sitemap derive from it). The default is the site's
-   domain, sensalio.de (owner, 2026-11-11); a build for another origin sets SITE_URL.
+   domain, sensalio.com (owner, 2026-12-11); a build for another origin sets SITE_URL.
    A build with PUBLIC_NOINDEX=1 is never indexed; Vercel's preview deployments are behind its
    login and send X-Robots-Tag: noindex themselves. Drafts for the owner (src/drafts) stay out of the sitemap.
    The developer docs are Markdown (src/content.config.ts); their links point into the site (remarkOpenCoreLinks), and the
    site's own pages write the public name as {name} (remarkPublicName). */
-const site = process.env.SITE_URL || 'https://sensalio.de';
+const site = process.env.SITE_URL || 'https://sensalio.com';
 const locales = ['en', 'de', 'es', 'it', 'fr'];
 
 export default defineConfig({
