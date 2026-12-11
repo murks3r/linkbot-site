@@ -27,8 +27,8 @@ on this branch, with the command named.
 | Value | Goes into | Today |
 | -- | -- | -- |
 | The public name | `PUBLIC_NAME` in `src/i18n/terms.ts` (one line, §2) | `Linkbot` (inside it stays Linkbot) |
-| The domain, e.g. `example.com` (registering it costs money) | the Vercel project's domains (§3.2), DNS at the registrar (§3.3), `SITE_URL` (§3.4) | `sensalio.de` (owner, 2026-11-11), the default of `SITE_URL` |
-| A mailbox on that domain (suggested `hallo@sensalio.de`) | `CONTACT_EMAIL` in the production environment (§3.5) | unset; footer and `/contact` say "in preparation" |
+| The domain, e.g. `example.com` (registering it costs money) | the Vercel project's domains (§3.2), DNS at the registrar (§3.3), `SITE_URL` (§3.4) | `sensalio.com` (owner, 2026-12-11), the default of `SITE_URL` |
+| A mailbox on that domain (suggested `hallo@sensalio.com`) | `CONTACT_EMAIL` in the production environment (§3.5) | unset; footer and `/contact` say "in preparation" |
 | Imprint and privacy text from counsel | `src/legal/imprint.ts`, `src/legal/privacy.ts` | "in preparation" |
 | The licence of the open-core repository and its publication | `OPEN_CORE_REPO_URL`, the docs' "Not published yet" note (§7) | private, licence not chosen |
 | The go | merge to `main`; the production deploy | after the Trust gate |
@@ -82,7 +82,7 @@ on this branch, with the command named.
 
 **`SITE_URL` from the environment: done.** `astro.config.mjs` reads `SITE_URL`; the canonical links, the language
 alternates, `og:url`, `og:image`, schema.org, the sitemap and `robots.txt` derive from it; `llms.txt` links relatively.
-Without it the origin is `https://sensalio.de` (owner, 2026-11-11); setting `SITE_URL=https://sensalio.de` in
+Without it the origin is `https://sensalio.com` (owner, 2026-12-11); setting `SITE_URL=https://sensalio.com` in
 Production anyway keeps the origin explicit. A preview keeps the same canonical links, which is right: it is behind
 Vercel's login and not indexed.
 **Checked 2026-11-03:** `SITE_URL=https://linkbot-domain-tbd.invalid npx astro build` → 136 pages; no file in `dist/`
