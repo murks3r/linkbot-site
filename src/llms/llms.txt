@@ -8,7 +8,7 @@
 This file is a plain-text summary of the developer site for language models. It makes no claim beyond the pages it
 links to, and every sentence is true on the day of the site's status check (see Status). The full text of every
 English page is in [llms-full.txt](/llms-full.txt). What {name} is, for readers who are not developers, is on
-[sensalio.de](https://sensalio.de/en). The developer docs are in English; the start page, Developers, Status, the
+[sensalio.com](https://sensalio.com/en). The developer docs are in English; the start page, Developers, Status, the
 changelog and the legal pages are also in German, Spanish, Italian and French under /de, /es, /it and /fr.
 
 ## Not published yet

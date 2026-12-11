@@ -3,7 +3,7 @@
   "type": "module",
   "version": "0.2.0",
   "private": true,
-  "description": "Sensalio's developer site (docs.sensalio.de): the quickstart, the developer docs, status and changelog. Static, crawlable, no tracking.",
+  "description": "Sensalio's developer site (docs.sensalio.com): the quickstart, the developer docs, status and changelog. Static, crawlable, no tracking.",
   "scripts": {
     "dev": "astro dev",
     "build": "astro check && astro build",
