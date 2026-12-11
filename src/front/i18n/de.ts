@@ -73,7 +73,7 @@ export const de: FrontCopy = {
     },
     bottom: {
       h2: `Sie entwickeln nicht? Was ${PUBLIC_NAME} ist, in einfachen Worten.`,
-      button: 'Auf sensalio.de lesen',
+      button: 'Auf sensalio.com lesen',
       line: 'Alles, was hier zu sehen ist, läuft mit erfundenen Daten; geprüft am {date}.',
       status: 'Der ganze Stand',
     },

@@ -73,7 +73,7 @@ export const it: FrontCopy = {
     },
     bottom: {
       h2: `Non sviluppa software? Che cos’è ${PUBLIC_NAME}, in parole semplici.`,
-      button: 'Lo legga su sensalio.de',
+      button: 'Lo legga su sensalio.com',
       line: 'Tutto ciò che si vede qui funziona con dati fittizi; controllato il {date}.',
       status: 'Lo stato completo',
     },
