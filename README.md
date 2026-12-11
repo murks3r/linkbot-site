@@ -1,9 +1,9 @@
-# Sensalio — developer site (docs.sensalio.de)
+# Sensalio — developer site (docs.sensalio.com)
 
 The crawlable developer pages for Sensalio: the start page with the 5-minute quickstart and a demo of "both say yes",
 `/developers`, the developer docs under `/developers/docs` (English), the status, the changelog, and the privacy
 notice, imprint and contact page as marked placeholders until their texts are released. What Sensalio is, for readers
-who are not developers, is the marketing site `sensalio.de` (Verticals' `products/sensalio`, agreed 2026-11-11,
+who are not developers, is the marketing site `sensalio.com` (Verticals' `products/sensalio`, agreed 2026-11-11,
 `src/lib/marketing.ts`); the marketing pages that lived here redirect there (`vercel.json`, `tests/redirects.test.mjs`).
 The product itself runs on a platform's own pages (the widget, the console, the Space API); the site explains, it
 never matches.
@@ -17,12 +17,12 @@ owner's go. The structure is concept A8 (the design canvas `design/concept-a8`);
 
 | Route | What it does |
 |---|---|
-| `/` | one headline, the 5-minute quickstart as the one button, the docs beside it, the "both say yes" demo with two fictional businesses (in the browser only), the shortest embed, and a link to `sensalio.de` |
+| `/` | one headline, the 5-minute quickstart as the one button, the docs beside it, the "both say yes" demo with two fictional businesses (in the browser only), the shortest embed, and a link to `sensalio.com` |
 | `/developers` | the shortest embed, an SDK example, the docs by section, and what is not available yet |
 | `/developers/docs/…` | Connect's open-core export and the site's own two pages, in English (`src/lib/open-core-docs.ts`) |
 | `/status`, `/changelog` | where each part stands, dated; one entry per product step |
 | `/privacy`, `/imprint`, `/contact` | placeholders that say the texts are in preparation; nothing legal is invented |
-| redirects | `/faq`, `/how-it-works`, `/who-sees-what`, `/demo`, `/request-a-demo`, `/verticals`, `/one-page` and the one-page PDFs go to `sensalio.de` (German at its root, English under `/en`); `/platforms/*` go to their page in the docs, `/platforms`, `/platforms/console` and `/for-platforms` to `/developers` |
+| redirects | `/faq`, `/how-it-works`, `/who-sees-what`, `/demo`, `/request-a-demo`, `/verticals`, `/one-page` and the one-page PDFs go to `sensalio.com` (German at its root, English under `/en`); `/platforms/*` go to their page in the docs, `/platforms`, `/platforms/console` and `/for-platforms` to `/developers` |
 
 English is at the root; German, Spanish, Italian and French are under `/de`, `/es`, `/it` and
 `/fr`, with the same routes. All five languages have their own catalogue; a language added without
@@ -70,8 +70,8 @@ The site wears the widget's design so that both read as one product (`docs/front
 
 | Variable | Default | Meaning |
 |---|---|---|
-| `SITE_URL` | `https://docs.sensalio.de` | canonical origin (canonical links, alternates, Open Graph, schema.org, robots.txt, sitemap). The default is the developer site's domain (agreed with Verticals, 2026-11-11; the marketing site is `sensalio.de`); a build for another origin sets it. |
-| `CONTACT_EMAIL` | unset | the contact address, a mailbox on `sensalio.de` (suggested: `hallo@sensalio.de`, created by the owner); unset, every page says contact details are in preparation |
+| `SITE_URL` | `https://docs.sensalio.com` | canonical origin (canonical links, alternates, Open Graph, schema.org, robots.txt, sitemap). The default is the developer site's domain (agreed with Verticals, 2026-11-11; the marketing site is `sensalio.com`); a build for another origin sets it. |
+| `CONTACT_EMAIL` | unset | the contact address, a mailbox on `sensalio.com` (suggested: `hallo@sensalio.com`, created by the owner); unset, every page says contact details are in preparation |
 | `PUBLIC_NOINDEX` | unset | `1`: `noindex` on every page and `Disallow: /` in robots.txt. Vercel's preview deployments do not need it: they are behind Vercel's login and send `X-Robots-Tag: noindex` themselves |
 
 The public name is one constant, `PUBLIC_NAME` in `src/i18n/terms.ts` (`Sensalio`; every page's own copy, `llms.txt`, site name, schema.org); the legal entity is `LEGAL_NAME` beside it (`Linkbot OÜ` until the register entry). The developer docs under `/developers/docs` are Connect's export and keep its wording.

@@ -1,7 +1,7 @@
-/* The home (/) of the developer site (docs.sensalio.de, agreed with Verticals 2026-11-11): one headline with the problem
+/* The home (/) of the developer site (docs.sensalio.com, agreed with Verticals 2026-11-11): one headline with the problem
    and the promise, the 5-minute quickstart as the one button, the docs beside it, the "both say yes" demo as a small
    proof (src/components/front/Trial.astro), the shortest embed and, for readers who are not developers, a link to the
-   marketing site sensalio.de (src/lib/marketing.ts). Plain language, no internal term on the page. The English source of src/front/copy.ts; each sentence has its rows in
+   marketing site sensalio.com (src/lib/marketing.ts). Plain language, no internal term on the page. The English source of src/front/copy.ts; each sentence has its rows in
    docs/truth-check.md (named per section below) and its line in the claim table of docs/front/home-v3.md. */
 import { PUBLIC_NAME } from '../i18n/terms.ts';
 export const LANDING = {
@@ -84,7 +84,7 @@ export const LANDING = {
   /* 4 · rows site.synthetic, how.today (now). What Sensalio is, for readers who are not developers: the marketing site. */
   bottom: {
     h2: `Not a developer? What ${PUBLIC_NAME} is, in plain words.`,
-    button: 'Read it on sensalio.de',
+    button: 'Read it on sensalio.com',
     line: 'Everything shown here runs with fictional data; checked on {date}.',
     status: 'The full status',
   },

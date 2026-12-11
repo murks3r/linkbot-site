@@ -1,5 +1,5 @@
-/* The marketing pages moved to sensalio.de (src/lib/marketing.ts); their old addresses here redirect (vercel.json). Every
-   old address, in every language, has exactly one rule; a rule to sensalio.de goes to that site's home in the reader's
+/* The marketing pages moved to sensalio.com (src/lib/marketing.ts); their old addresses here redirect (vercel.json). Every
+   old address, in every language, has exactly one rule; a rule to sensalio.com goes to that site's home in the reader's
    language or to its matching section (Verticals' map, 2026-11-11: German at the root, English under /en, which also
    takes Spanish, Italian and French); the integration pages go to their page in the docs here. A rule names no
    parameter, so Vercel appends nothing to its destination. The build checks, skipped until the site is built: no page
@@ -15,7 +15,7 @@ const dist = new URL('../dist/', import.meta.url);
 const skip = !existsSync(new URL('index.html', dist)) && 'build the site first';
 const built = path => existsSync(new URL(`.${path === '/' ? '/index' : path}.html`, dist));
 
-/** Each old page and where it goes: [English and the other languages, German] on sensalio.de, or a path here. */
+/** Each old page and where it goes: [English and the other languages, German] on sensalio.com, or a path here. */
 const MOVED = {
   '/faq': ['/en#faq', '/#faq'],
   '/how-it-works': ['/en#how', '/#how'],
